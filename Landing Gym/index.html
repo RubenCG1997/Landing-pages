@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Gym</title>
+
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    <!--Vinculación de tipografía-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Cabecera-->
+    <header>
+        <nav>
+            <a href="#" class="logo">My Gym</a>
+            <ul>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#instalaciones">Instalaciones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        
+        <video src="assets/video.mp4"  muted loop autoplay ></video>
+        <div class="header-txt">
+            <h1>Entrena sin limites</h1>
+            <p>Proxima apertura del gimnasio de tus sueños.Si te quieres poner petado ya sabes, espabila un poco y apuntate ya</p>
+            <a href="#contacto" class="btn">Reserva ya</a>
+        </div>
+    </header>
+
+    <!--Información principal-->
+    <main>
+        <section id="planes" class="planes" >
+            <h2>Nuestros planes</h2>
+            <div class="grid-planes">
+                <article>
+                    <h3 class="planes-titulo">Plan Básico</h3>
+                    <ul>
+                        <li class="planes-lista">Acceso de 8:00-22:00</li>
+                        <li class="planes-lista">Zona de cardio y pesas</li>
+                        <li class="planes-lista">1 clase grupal semamal</li>
+                    </ul>
+                    <a href="#reservar" class="btn-reservar">Reservar ahora</a>
+                </article>
+                <article>
+                    <h3 class="planes-titulo">Plan Premium</h3>
+                    <ul>
+                        <li class="planes-lista">Plan Básico</li>
+                        <li class="planes-lista">Acceso a clases grupales ilimitadas</li>
+                    </ul>
+                    <a href="#reservar" class="btn-reservar">Reservar ahora</a>
+                </article>
+                <article>
+                    <h3  class="planes-titulo">Plan Familiar</h3>
+                    <ul>
+                        <li class="planes-lista">Plan Premium</li>
+                        <li class="planes-lista">Descuento por familia de 4 del 20%</li>
+                    </ul>
+                    <a href="#reservar" class="btn-reservar">Reservar ahora</a>
+                </article>
+            </div>
+    </section>
+    </main>
+    
+    <!--Información sobre instalaciones-->
+    <section id="instalaciones" class="instalaciones">
+        <div class="tipos-instalaciones">
+            <div class="pesas"><p>Zona de pesas</p></div>
+            <div class="cardio"><p>Zona de cardio</p></div>
+            <div class="grupal"><p>Clases grupales</p></div>
+        </div>
+    </section>
+
+    
+    <!--Contacto,redes sociales y derechos de autor-->
+    <footer id="contacto">
+        <div class="footer">
+            <p>© 2025 My Gym</p>
+            <div class="contacto">
+                <p>tel:625912421</p>
+            </div>
+            <div class="social">
+                <img src="assets/logotipo-de-instagram.png">
+                <img src="assets/facebook.png">
+                <img src="assets/logotipos.png">
+            </div>
+        </div>
+    </footer>
+    
+    <!--Vinculación de swiper-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!--Vinculación de script-->
+    <script src="script.js"></script>
+</body>
+</html>

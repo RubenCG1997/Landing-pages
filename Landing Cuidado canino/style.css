@@ -1,0 +1,247 @@
+@import url("https://fonts.googleapis.com/css2?family=Chewy&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+/*font-family: "Chewy", system-ui;*/
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+nav {
+  z-index: 1000;
+  position: fixed;
+  display: flex;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  height: 55px;
+  padding: 5px 15px;
+  width: 100%;
+  background-color: indigo;
+  backdrop-filter: blur(8px);
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Chewy", system-ui;
+  color: rgb(226, 68, 147);
+}
+
+.telefono {
+  width: 30px;
+  height: 30px;
+}
+
+nav img {
+  width: 40px;
+  height: 40px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+nav ul li {
+  color: rgb(226, 68, 147);
+  font-family: "Chewy", system-ui;
+  font-weight: bold;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+nav ul li:hover {
+  color: rgb(255, 255, 255);
+}
+
+.btn {
+  display: inline-block;
+  background-color: rgb(226, 68, 147);
+  color: rgb(255, 255, 255);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.btn:hover {
+  background-color: rgb(255, 255, 255);
+  color: rgb(226, 68, 147);
+}
+
+header {
+  z-index: 0;
+  position: relative;
+  background-image: url(assets/Formulario.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.header-container {
+  margin: auto;
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  top: 0;
+  right: 0;
+  left: 0;
+  margin-top: 70px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: justify;
+  text-transform: initial;
+  gap: 12px;
+  width: 400px;
+  margin-left: 50px;
+}
+
+.info-container a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Chewy", system-ui;
+  font-size: 30px;
+  color: rgb(226, 68, 147);
+  width: 100%;
+}
+
+.info-container a img {
+  width: 75px;
+  height: 75px;
+}
+
+.info-container h1 {
+  font-family: "Chewy", system-ui;
+  font-size: 40px;
+  color: rgb(226, 68, 147);
+}
+
+.info-container p {
+  font-family: "Chewy", system-ui;
+  font-size: 20px;
+  color: rgb(226, 68, 147);
+}
+
+.action {
+  display: flex;
+  width: 400px;
+  margin-top: 12px;
+}
+.action input,
+.action .btn-action {
+  flex: 1;
+  height: 48px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+}
+
+.action input {
+  padding: 0 12px;
+  border: 1px solid #ccc;
+  border-right: none;
+  background: #fff;
+  color: #333;
+}
+
+.action .btn-action {
+  border: 1px solid #ccc;
+  background: rgb(226, 68, 147);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action .btn-action:hover {
+  background-color: #fff;
+  color: rgb(226, 68, 147);
+}
+.servicios-container {
+  display: flex;
+  text-align: justify;
+  flex-direction: row;
+  justify-self: flex-end;
+  text-transform: initial;
+  margin-right: 50px;
+  flex-wrap: wrap;
+}
+
+.card-servicios {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 16px;
+}
+.card-servicios article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-servicios article img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 100px;
+  display: block;
+  width: 150px;
+  height: 150px;
+}
+.card-servicios article h3 {
+  font-family: "Chewy", system-ui;
+  font-size: 20px;
+  color: rgb(226, 68, 147);
+}
+footer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: indigo;
+  padding: 5px 15px;
+}
+
+.footer-container p {
+  display: flex;
+  font-family: "Chewy", system-ui;
+  margin: 0;
+  font-size: 20px;
+  color: rgb(226, 68, 147);
+}
+
+.footer-container {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-social {
+  position: absolute;
+  display: flex;
+  gap: 12px;
+  right: 20px;
+}
+
+.social img {
+  width: 25px;
+  height: 25px;
+}
